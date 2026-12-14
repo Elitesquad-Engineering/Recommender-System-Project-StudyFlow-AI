@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Frontend dependencies and build files
+node_modules/
+frontend/dist/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database files
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Private data
+data/private/*
+!data/private/.gitkeep
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Temporary and log files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
